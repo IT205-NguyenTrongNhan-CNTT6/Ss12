@@ -49,13 +49,13 @@ while True:
             print(f"{"ID":<10}| {"Tên Nhân Viên":<20}| {"Mức Lương":<15}")
             print("-" * 50)
             for index,value in enumerate(employee,start=0):
-                 print(f"{index + 1:<5}| {employee[index]["id"]:<8}| {employee[index]["name"]:<20}| {employee[index]["salary"]:<5}|")
+                 print(f"{employee[index]["id"]:<8}| {employee[index]["name"]:<20}| {employee[index]["salary"]:<5}|")
         case "3":
              del_id = input("Nhập mã sản phẩm cần xóa: ")
              flag = False 
-             for index, value in enumerate(del_id,start = 0):
-                if (del_id[index]["id"] ==  del_id):
-                    del del_id[index]
+             for index, value in enumerate(employee,start = 0):
+                if (employee[index]["id"] == del_id):
+                    del employee[index]
                     print("Đã xóa")
                     flag = True
                     break
