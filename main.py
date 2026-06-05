@@ -51,9 +51,9 @@ while True:
             for index,value in enumerate(employee,start=0):
                  print(f"{employee[index]["id"]:<8}| {employee[index]["name"]:<20}| {employee[index]["salary"]:<5}|")
         case "3":
-             del_id = input("Nhập mã sản phẩm cần xóa: ")
+             del_id = int(input("Nhập mã sản phẩm cần xóa: "))
              flag = False 
-             for index, value in enumerate(employee,start = 0):
+             for index, value in enumerate(employee,start=0):
                 if (employee[index]["id"] == del_id):
                     del employee[index]
                     print("Đã xóa")
